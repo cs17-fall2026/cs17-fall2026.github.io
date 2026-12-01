@@ -13,11 +13,15 @@ const notesData: NoteData[] = [
   //   slidesUrl:
   //     "https://drive.google.com/file/d/14MGNUAp-nFtCQQR9M8DIRsw8n2CUIHbm/view?usp=sharing",
   // },
-  // {
-  //   date: "11/24: Big Questions",
-  //   slidesUrl:
-  //     "https://drive.google.com/file/d/1aAD0jPJKkYfXoXdr917jrVekCdrKerrn/view?usp=sharing",
-  // },
+{
+    date: "11/30: BNB & Fractional Knapsack",
+    slidesUrl:
+      "https://drive.google.com/file/d/1TS0RdOaQIbpjenPQeYrffzH63Cb2bFbB/view?usp=drive_link",
+    notesUrl: 
+      "https://drive.google.com/file/d/1N0PRfIzjKgbucObMIymjWK8hjz5Kb6WH/view?usp=drive_link",
+    video:
+      "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7cf0ddcc-a831-4bad-a160-b5120139b23a"
+},
 {
     date: "11/23: Game-Tree Search",
     slidesUrl:
