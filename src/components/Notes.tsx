@@ -8,11 +8,24 @@ interface NoteData {
 }
 
 const notesData: NoteData[] = [
-  // {
-  //   date: "12/3: Limits of Sorting",
-  //   slidesUrl:
-  //     "https://drive.google.com/file/d/14MGNUAp-nFtCQQR9M8DIRsw8n2CUIHbm/view?usp=sharing",
-  // },
+{
+    date: "12/4: Revisiting Analysis",
+    slidesUrl:
+      "https://drive.google.com/file/d/1KIwQTADpQbOBNF5fIoDPjuXIXeBoF1GC/view?usp=drive_link",
+    notesUrl: 
+      "https://drive.google.com/file/d/12nAbIDJHVEsfdNwPg4C-uUYIYF0ozneJ/view?usp=drive_link",
+    video:
+      "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=9776e9f3-ff78-4bd5-ba61-b516013abc4e"
+},
+{
+    date: "12/2: Alpha-Beta Pruning",
+    slidesUrl:
+      "https://drive.google.com/file/d/1swFKfOQCniBSvxaPUNKT7hmrp1HF6-14/view?usp=drive_link",
+    notesUrl: 
+      "https://drive.google.com/file/d/1dxQxSoZ-RRwNEamnEL6Ab6cBCRuH6xWa/view?usp=drive_link",
+    video:
+      "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8a154a63-839c-4fe6-a659-b5140139381a"
+},
 {
     date: "11/30: BNB & Fractional Knapsack",
     slidesUrl:
